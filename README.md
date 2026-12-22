@@ -5,7 +5,7 @@
 When the water supply gets cut, our household has to make one tank last the whole day, and every leaky tap, long shower or overflowing tank hurts.
 AquaDay turns that daily scramble into a strategy game: you plan tasks, fix leaks, catch the mains supply without overflowing, and chain used water the way we do at home (rice water goes to the plants, laundry water goes to the mop and the toilet).
 
-▶ **Play in the browser:** `https://<your-app>.up.railway.app`
+▶ **Play in the browser:** https://larpathonindumini-production.up.railway.app
 
 ---
 
