@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn>=0.29
+# faster HTTP parsing and event loop; uvicorn picks them up automatically
+httptools>=0.6
+uvloop>=0.19; sys_platform != "win32"

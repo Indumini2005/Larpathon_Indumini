@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+game/build/
+server/scores.db
+*.db
+.DS_Store
